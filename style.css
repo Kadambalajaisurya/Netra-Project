@@ -71,7 +71,7 @@ nav a:hover{
     color: #39d6a0;
     font-size: 11px;
 }
-.online{
+.online-dot{
     width: 9px;
     height: 9px;
     background: #39d6a0;
@@ -110,13 +110,13 @@ nav a:hover{
 
   }
 .kpi-card:hover{
-    border: colour #438cff;
-    transform: translate translate(-3px);
+    border-color: #438cff;
+    transform: translateY(-3px);
 
-} 
+}
   .kpi-card span{
     color: #91a8c5;
-    font: size 10px;
+    font-size: 10px;
     letter-spacing:1px;
     font-weight: bold;
   }
@@ -174,7 +174,7 @@ nav a:hover{
             margin-bottom:20px ;
         }  
 
-         #rover.search, .metric-heading select{
+         #rover-search, .metric-heading select{
     background: #0b1627;
     border: 1px solid #2a4262;
     color : #54a5ff;
@@ -186,7 +186,11 @@ nav a:hover{
     width: 100%;
     overflow: auto;
 }
-
+  table{
+    width: 100%;
+    min-width:850px;
+    border-collapse: collapse;
+  }
          
 
          
@@ -230,9 +234,19 @@ nav a:hover{
 
 
                 }  
-                tbody td:nth-child(3){
-                    color: #39d6a0;
+                .status-badge{
+                    display: inline-block;
+                    padding: 5px 9px;
+                    border-radius: 12px;
                     font-weight: bold;
+                }
+                .status-badge.online{
+                    color: #39d6a0;
+                    background: #12382f;
+                }
+                .status-badge.offline{
+                    color: #ff7a7a;
+                    background: #40242b;
                 }   
 
         .table-note,.metric-note{
@@ -240,3 +254,4 @@ nav a:hover{
             font-size: 12px;
             margin-bottom: 12px;
         }
+    
